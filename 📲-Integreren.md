@@ -1,1 +1,1 @@
-https://kosterm14.github.io/the-client-layout-in-css/)
+[Mijn layouts zijn hier te vinden](https://kosterm14.github.io/the-client-layout-in-css/)
