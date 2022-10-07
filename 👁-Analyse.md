@@ -1,1 +1,1 @@
-a
+In de analyse fase bekeek ik de lay-outs en bedacht ik al in mijn hoofd wat ik ongeveer moest doen (hoeveel columns en rows per lay-out)
