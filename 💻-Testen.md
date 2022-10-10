@@ -1,1 +1,1 @@
-t
+Ik zat voortdurend te testen en verbeteren om ervoor te zorgen dat de lay-outs zo goed mogelijk waren.
